@@ -24,7 +24,6 @@ I am an Integrated M.Sc. Biotechnology student passionate about bioinformatics, 
 
 - Python
 - Git & GitHub
-- Linux
 - NGS Data Analysis
 
 ## 📫 Connect with Me
